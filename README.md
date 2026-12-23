@@ -1,1 +1,1 @@
-# Edge-App-OSSD-Ass-1.py
+#Tkinter app OSSD
